@@ -1,0 +1,7 @@
+﻿frontend
+backend/.venv
+backend/uploads
+backend/*.db
+**/__pycache__
+.env
+.git

@@ -1,0 +1,43 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 220 20% 98%;
+  --foreground: 222 35% 12%;
+  --card: 0 0% 100%;
+  --muted: 220 16% 94%;
+  --muted-foreground: 220 10% 42%;
+  --border: 220 14% 88%;
+  --primary: 222 60% 22%;
+  --primary-foreground: 0 0% 100%;
+  --accent: 162 70% 94%;
+  --accent-foreground: 162 80% 22%;
+  --success: 152 62% 36%;
+  --warning: 36 90% 46%;
+  --danger: 0 72% 50%;
+  --sidebar: 222 47% 11%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.prose-fin h1, .prose-fin h2, .prose-fin h3 { font-weight: 600; margin: 0.9em 0 0.4em; }
+.prose-fin p { margin: 0.5em 0; line-height: 1.65; }
+.prose-fin ul { list-style: disc; padding-left: 1.25rem; margin: 0.5em 0; }
+.prose-fin ol { list-style: decimal; padding-left: 1.25rem; margin: 0.5em 0; }
+.prose-fin blockquote { border-left: 3px solid hsl(var(--warning)); padding-left: 0.75rem; color: hsl(var(--muted-foreground)); margin: 0.75em 0; }
+.prose-fin table { border-collapse: collapse; margin: 0.75em 0; font-size: 0.875rem; width: 100%; }
+.prose-fin th, .prose-fin td { border: 1px solid hsl(var(--border)); padding: 0.4rem 0.65rem; text-align: left; }
+.prose-fin th { background: hsl(var(--muted)); font-weight: 600; }
+.prose-fin code { background: hsl(var(--muted)); padding: 0.1rem 0.3rem; border-radius: 4px; font-size: 0.85em; }
+.prose-fin a { color: hsl(var(--primary)); text-decoration: underline; }

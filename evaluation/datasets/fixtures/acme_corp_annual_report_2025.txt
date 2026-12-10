@@ -1,0 +1,31 @@
+ACME CORP
+ANNUAL REPORT FISCAL YEAR 2025
+SYNTHETIC DOCUMENT FOR BENCHMARKING - NOT A REAL COMPANY
+
+--- Page 1 ---
+COMPANY HIGHLIGHTS
+Acme Corp reports on its performance for fiscal years 2021 through 2025. All amounts are in USD millions unless stated.
+At the end of fiscal 2025, Acme Corp had 15,775 employees, compared with 15,516 employees at the end of fiscal 2024.
+
+--- Page 2 ---
+CONSOLIDATED STATEMENTS OF INCOME
+(in USD millions)
+Fiscal Year | Revenue | Operating Income | Net Income
+FY2021 | 8,200 | 1,476 | 1,066
+FY2022 | 9,102 | 1,547 | 965
+FY2023 | 9,921 | 1,885 | 1,252
+FY2024 | 11,409 | 1,825 | 1,197
+FY2025 | 12,778 | 2,556 | 1,886
+
+--- Page 3 ---
+MANAGEMENT'S DISCUSSION AND ANALYSIS
+Fiscal 2022: Revenue increased in fiscal 2022 due to price increases and new product launches. Net income decreased in fiscal 2022 due to elevated restructuring charges.
+Fiscal 2023: Revenue increased in fiscal 2023 due to strong demand in the enterprise segment. Net income increased in fiscal 2023 due to a one-time gain on asset sales.
+Fiscal 2024: Revenue increased in fiscal 2024 due to price increases and new product launches. Net income decreased in fiscal 2024 due to increased raw-material costs.
+Fiscal 2025: Revenue increased in fiscal 2025 due to price increases and new product launches. Net income increased in fiscal 2025 due to improved product mix and cost discipline.
+
+--- Page 4 ---
+OUTLOOK AND RISK FACTORS
+Looking ahead, management expects moderate growth, tempered by continued pricing pressure.
+The principal risk to this outlook is foreign currency volatility.
+Acme Corp does not provide guidance on its share price and makes no forecast of its stock price performance.
